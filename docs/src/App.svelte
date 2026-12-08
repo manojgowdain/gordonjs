@@ -25,6 +25,7 @@
   <nav aria-label="Main navigation">
     <a href="#what-is">What is GordonJS?</a>
     <a href="#quickstart">Quickstart</a>
+    <a href="#production-performance">Production performance</a>
   </nav>
 </header>
 
@@ -162,6 +163,47 @@ npm run dev</code></pre>
         <span>runs the build</span>
       </div>
     </div>
+  </section>
+
+  <section id="production-performance" class="section">
+    <div class="section-heading">
+      <p class="eyebrow">Production builds</p>
+      <h2>What can Go change for performance?</h2>
+      <p>
+        Development runs your app with Node.js and TSX. A production build
+        compiles the supported JavaScript or TypeScript into a native
+        Go-powered executable, which runs without Node.js or TSX.
+      </p>
+    </div>
+    <div class="steps-grid">
+      <article class="step-card">
+        <h3>Native execution</h3>
+        <p>
+          Compiled code can avoid JavaScript engine overhead. This may help
+          startup time and CPU use when application work is the bottleneck.
+        </p>
+      </article>
+      <article class="step-card">
+        <h3>Not every app gets faster</h3>
+        <p>
+          Results depend on the workload. An API waiting on a database or
+          network may see little change, and GordonJS supports a limited
+          JavaScript and TypeScript subset.
+        </p>
+      </article>
+      <article class="step-card">
+        <h3>Measure your workload</h3>
+        <p>
+          Compare equivalent production workloads and track throughput,
+          p95/p99 latency, startup time, CPU, and memory before drawing
+          conclusions.
+        </p>
+      </article>
+    </div>
+    <p class="fine-print">
+      GordonJS does not promise a fixed speedup. “Optimized” is a project goal;
+      reliable performance claims require repeatable benchmarks.
+    </p>
   </section>
 
   <section id="naming" class="section naming-section">

@@ -52,4 +52,15 @@ npx create-gordon-app my-app
 ```
 
 Then follow the generated project's README.
+
+## Run tests
+
+From the repository root, run the SDK, CLI, and app-generator tests with:
+
+```sh
+node --test
+```
+
+The CLI integration test builds and runs a native server, so it requires Go
+1.26 or newer.
 # gordonjs
