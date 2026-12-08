@@ -1,0 +1,38 @@
+{
+  "name": "@manojgowdain/gordonjs",
+  "version": "0.1.0",
+  "description": "A Go-powered JavaScript runtime and minimal HTTP SDK",
+  "license": "MIT",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "bin": {
+    "gordon": "./bin/gordon.mjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "mod.ts",
+    "bin/",
+    "go/",
+    "README.md",
+    "THIRD_PARTY_NOTICES.md",
+    "jsr.json",
+    "deno.json"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11"
+  }
+}

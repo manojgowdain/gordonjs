@@ -1,0 +1,22 @@
+{
+  "name": "@manojgowdain/gordonjs",
+  "version": "0.1.0",
+  "license": "MIT",
+  "exports": "./mod.ts",
+  "nodeModulesDir": "auto",
+  "compilerOptions": {
+    "strict": true
+  },
+  "tasks": {
+    "check": "deno check mod.ts"
+  },
+  "publish": {
+    "include": [
+      "mod.ts",
+      "index.js",
+      "index.d.ts",
+      "README.md",
+      "THIRD_PARTY_NOTICES.md"
+    ]
+  }
+}

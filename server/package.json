@@ -1,0 +1,24 @@
+{
+  "name": "gordonjs-example",
+  "version": "0.1.0",
+  "description": "Example application built with GordonJS",
+  "main": "server.js",
+  "scripts": {
+    "dev": "gordon dev",
+    "build": "gordon build",
+    "start": "gordon start"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "@manojgowdain/gordonjs": "file:../sdk"
+  }
+}

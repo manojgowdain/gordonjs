@@ -1,0 +1,17 @@
+{
+  "name": "__APP_NAME__",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "gordon dev",
+    "build": "gordon build",
+    "start": "gordon start"
+  },
+  "dependencies": {
+    "@manojgowdain/gordonjs": "^0.1.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.15"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "create-gordon-app",
+  "version": "0.1.0",
+  "description": "Create a GordonJS application",
+  "type": "module",
+  "bin": {
+    "create-gordon-app": "./bin/create-gordon-app.mjs"
+  },
+  "files": [
+    "bin/",
+    "templates/"
+  ],
+  "engines": {
+    "node": ">=20"
+  }
+}
