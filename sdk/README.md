@@ -18,15 +18,20 @@ app.listen(3000, () => {
 });
 ```
 
-The package also provides the `gordon` command:
+The package also provides the `gordon` command. In an app project, use the
+project scripts so npm can find the locally installed CLI:
 
-- `gordon dev` runs the entry file with TSX.
-- `gordon build` compiles `server.ts` or `server.js` into a native executable.
-- `gordon start` runs the built executable.
+- `npm run dev` runs `gordon dev` with TSX.
+- `npm run build` compiles `server.ts` or `server.js` into a native executable.
+- `npm start` runs the built executable.
+
+For a direct invocation, use `npx gordon dev`. The `gordon` command is not
+installed globally by default, so bare `gordon dev` may not be recognized by
+your shell.
 
 ## Prerequisites
 
-- Go 1.26 or newer is required for `gordon build`. The compatible Gun compiler
+- Go 1.26 or newer is required for `npm run build`. The compatible Gun compiler
   and its Go runtime source are bundled with this SDK; a separate Gun install
   is not needed.
 - Node.js 20 or newer is required to run the npm package and its CLI. Bun can
