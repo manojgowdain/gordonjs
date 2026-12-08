@@ -22,3 +22,14 @@ npm run check
 npm run build
 npm run preview
 ```
+
+## GitHub Pages deployment
+
+Pushing changes to `main` under `docs/` runs the GitHub Actions workflow in
+`.github/workflows/deploy-docs.yml`. The workflow checks and builds the site,
+then deploys `docs/dist` to GitHub Pages.
+
+In the repository settings, set **Pages → Build and deployment → Source** to
+**GitHub Actions** and set the custom domain to `gordonjs.js.org`. The
+`docs/public/CNAME` file is copied into the published site; configure the
+domain's DNS delegation with JS.ORG as well.
